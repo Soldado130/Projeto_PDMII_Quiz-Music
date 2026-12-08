@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Quiz&amp;Music Project PDMII</string>
+    <string name="welcome_message">Bem-vindo ao Quiz&amp;Music Project PDMII!</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="dev_name">Lucas Oliveira Vaz Martins</string>
+    <string name="dev_description">Estudante PDMII e desenvolvedor iniciante do projeto Quiz&amp;Music</string>
+    <string name="result_hits">Acertos: %1$d</string>
+    <string name="result_misses">Erros: %1$d</string>
+    <string name="result_percentage">Aproveitamento: %1$d%%</string>
+</resources>
